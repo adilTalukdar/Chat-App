@@ -1,0 +1,25 @@
+BACKEND (SERVER SIDE)
+Spring Boot
+Spring WebSocket
+Spring Messaging (STOMP Protocol)
+Thymeleaf
+
+FRONTEND (Client-Side)
+Thymeleaf
+JavaScript (ES6)
+SockJS
+STOMP.JS
+HTML/CSS
+Bootstrap
+
+TOOLS
+Maven
+Intell IJ
+
+
+
+Q1. What is STOMP
+Q2. What is web socket
+Q3. What is message broking (15:03)
+Q4. What is Sockjs
+Q5.
